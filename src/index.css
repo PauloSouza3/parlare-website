@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-dark font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-terracota text-white;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-terracota hover:bg-terracota-dark text-white font-semibold px-6 py-3 rounded-full transition-all duration-200 hover:scale-105 active:scale-95 shadow-lg hover:shadow-terracota/40;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border-2 border-current text-current font-semibold px-6 py-3 rounded-full transition-all duration-200 hover:scale-105 active:scale-95;
+  }
+
+  .section-title {
+    @apply font-display text-4xl md:text-5xl font-black leading-tight;
+  }
+
+  .speech-bubble {
+    position: relative;
+    @apply bg-white rounded-3xl;
+  }
+  .speech-bubble::after {
+    content: '';
+    position: absolute;
+    bottom: -16px;
+    left: 28px;
+    border: 16px solid transparent;
+    border-top-color: white;
+    border-bottom: 0;
+    border-left: 0;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Smooth scroll offset for fixed header */
+section[id] {
+  scroll-margin-top: 72px;
+}
