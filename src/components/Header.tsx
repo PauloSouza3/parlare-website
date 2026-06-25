@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { siteConfig } from '../config/site'
+import Logo from './Logo'
 
 const navLinks = [
   { label: 'Início',      href: '#inicio' },
@@ -28,13 +29,13 @@ export default function Header() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16 md:h-20">
         {/* Logo */}
-        <a href="#inicio" className="flex items-center gap-2 group" aria-label="Parlare — Início">
-          <div className="w-9 h-9 bg-terracota rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
-            <span className="text-white font-black text-lg leading-none">!</span>
-          </div>
-          <span className="font-display font-black text-2xl text-white tracking-tight">
-            PARLARE<span className="text-terracota">!</span>
-          </span>
+        <a href="#inicio" className="flex items-center group" aria-label="Parlare — Início">
+          <Logo
+            variant="horizontal"
+            color="#F5F0E8"
+            accent="#D4471A"
+            className="h-9 w-auto group-hover:scale-105 transition-transform origin-left"
+          />
         </a>
 
         {/* Desktop nav */}

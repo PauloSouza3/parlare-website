@@ -1,4 +1,5 @@
 import { siteConfig } from '../config/site'
+import Logo from './Logo'
 
 export default function Footer() {
   return (
@@ -8,13 +9,13 @@ export default function Footer() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 bg-terracota rounded-full flex items-center justify-center">
-                <span className="text-white font-black text-xl leading-none">!</span>
-              </div>
-              <span className="font-display font-black text-3xl text-white tracking-tight">
-                PARLARE<span className="text-terracota">!</span>
-              </span>
+            <div className="mb-4">
+              <Logo
+                variant="horizontal"
+                color="#F5F0E8"
+                accent="#D4471A"
+                className="h-10 w-auto"
+              />
             </div>
             <p className="text-white/50 leading-relaxed text-sm max-w-sm">
               Pizza em Cone em Recife. Sabor que fala por si, formato que você nunca vai esquecer. Venha nos visitar nas Graças!
